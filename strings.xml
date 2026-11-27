@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PageRunner Mini</string>
+    <string name="service_desc">Pastes a prompt into the Gemini app and presses Send. Test only.</string>
+</resources>
